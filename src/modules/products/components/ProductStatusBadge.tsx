@@ -6,19 +6,19 @@ type ProductStatusBadgeProps = {
 
 const statusMap: Record<ProductStatus, { label: string; className: string }> = {
   active: {
-    label: 'Active',
+    label: 'Faol',
     className: 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200',
   },
   draft: {
-    label: 'Draft',
+    label: 'Qoralama',
     className: 'bg-amber-50 text-amber-700 ring-1 ring-amber-200',
   },
   out_of_stock: {
-    label: 'Out of stock',
+    label: 'Tugagan',
     className: 'bg-rose-50 text-rose-700 ring-1 ring-rose-200',
   },
   archived: {
-    label: 'Archived',
+    label: 'Arxiv',
     className: 'bg-slate-100 text-slate-600 ring-1 ring-slate-200',
   },
 }

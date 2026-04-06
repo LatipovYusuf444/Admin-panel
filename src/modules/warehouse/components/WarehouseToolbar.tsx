@@ -21,7 +21,7 @@ export function WarehouseToolbar({ filters, categories, onFiltersChange }: Wareh
         </label>
 
         <label className="space-y-2">
-          <span className="text-sm font-medium text-[#55606d]">Stock holati</span>
+          <span className="text-sm font-medium text-[#55606d]">Zaxira holati</span>
           <select
             value={filters.status}
             onChange={(event) => onFiltersChange({ status: event.target.value as WarehouseFilters['status'] })}
@@ -60,7 +60,7 @@ export function WarehouseToolbar({ filters, categories, onFiltersChange }: Wareh
             <option value="all">Hammasi</option>
             <option value="in">Kirim</option>
             <option value="out">Chiqim</option>
-            <option value="transfer">Ko‘chirish</option>
+            <option value="transfer">Ko'chirish</option>
           </select>
         </label>
       </div>

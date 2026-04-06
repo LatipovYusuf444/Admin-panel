@@ -72,7 +72,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#8cf0d0]">❧</span>
-                <span>Mening ERP Plus</span>
+                <span>Mening ERP</span>
               </button>
 
               <button
@@ -83,7 +83,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#f4e28c]">#</span>
-                <span>Products</span>
+                <span>Mahsulotlar</span>
               </button>
 
               <button
@@ -94,7 +94,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#8fd1ff]">O</span>
-                <span>Warehouse</span>
+                <span>Ombor</span>
               </button>
 
               <button
@@ -105,7 +105,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#ffb7a3]">S</span>
-                <span>Sales</span>
+                <span>Savdo</span>
               </button>
 
               <button
@@ -116,7 +116,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#98f0c9]">F</span>
-                <span>Finance</span>
+                <span>Moliya</span>
               </button>
 
               <button
@@ -127,7 +127,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#d5b7ff]">R</span>
-                <span>Reports</span>
+                <span>Hisobotlar</span>
               </button>
 
               <button
@@ -138,7 +138,7 @@ export function DashboardShell({
                 }`}
               >
                 <span className="text-sm text-[#f2d59f]">G</span>
-                <span>Settings</span>
+                <span>Sozlamalar</span>
               </button>
 
               <div className="rounded-[14px] px-4 py-3 text-white/88">

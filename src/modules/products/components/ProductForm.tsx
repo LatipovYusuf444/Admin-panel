@@ -28,7 +28,7 @@ function buildInitialValues(product?: ProductRecord | null): ProductFormValues {
 export function ProductForm({ mode, product, submitting, onCancel, onSubmit }: ProductFormProps) {
   const [values, setValues] = useState<ProductFormValues>(() => buildInitialValues(product))
   const [errors, setErrors] = useState<Partial<Record<keyof ProductFormValues, string>>>({})
-  const title = useMemo(() => (mode === 'create' ? 'Create product' : 'Edit product'), [mode])
+  const title = useMemo(() => (mode === 'create' ? "Mahsulot qo'shish" : 'Mahsulotni tahrirlash'), [mode])
 
   useEffect(() => {
     setValues(buildInitialValues(product))
@@ -40,12 +40,12 @@ export function ProductForm({ mode, product, submitting, onCancel, onSubmit }: P
 
     const nextErrors: Partial<Record<keyof ProductFormValues, string>> = {}
 
-    if (!values.name.trim()) nextErrors.name = 'Name is required'
-    if (!values.sku.trim()) nextErrors.sku = 'SKU is required'
-    if (!values.barcode.trim()) nextErrors.barcode = 'Barcode is required'
-    if (!values.category.trim()) nextErrors.category = 'Category is required'
-    if (!values.price.trim() || Number(values.price) <= 0) nextErrors.price = 'Valid price is required'
-    if (values.quantity.trim() === '' || Number(values.quantity) < 0) nextErrors.quantity = 'Quantity must be 0 or more'
+    if (!values.name.trim()) nextErrors.name = 'Mahsulot nomi majburiy'
+    if (!values.sku.trim()) nextErrors.sku = 'SKU kiritilishi shart'
+    if (!values.barcode.trim()) nextErrors.barcode = 'Barcode kiritilishi shart'
+    if (!values.category.trim()) nextErrors.category = 'Kategoriya majburiy'
+    if (!values.price.trim() || Number(values.price) <= 0) nextErrors.price = "To'g'ri narx kiriting"
+    if (values.quantity.trim() === '' || Number(values.quantity) < 0) nextErrors.quantity = "Miqdor 0 yoki undan katta bo'lishi kerak"
 
     setErrors(nextErrors)
 
@@ -72,10 +72,10 @@ export function ProductForm({ mode, product, submitting, onCancel, onSubmit }: P
 
       <form onSubmit={handleSubmit} className="space-y-4 px-5 py-5">
         <div className="grid gap-4 md:grid-cols-2">
-          <Field label="Name" error={errors.name}>
+          <Field label="Nomi" error={errors.name}>
             <input value={values.name} onChange={(event) => setField('name', event.target.value)} className={inputClassName} />
           </Field>
-          <Field label="Category" error={errors.category}>
+          <Field label="Kategoriya" error={errors.category}>
             <input value={values.category} onChange={(event) => setField('category', event.target.value)} className={inputClassName} />
           </Field>
           <Field label="SKU" error={errors.sku}>
@@ -84,26 +84,26 @@ export function ProductForm({ mode, product, submitting, onCancel, onSubmit }: P
           <Field label="Barcode" error={errors.barcode}>
             <input value={values.barcode} onChange={(event) => setField('barcode', event.target.value)} className={inputClassName} />
           </Field>
-          <Field label="Price" error={errors.price}>
+          <Field label="Narx" error={errors.price}>
             <input value={values.price} onChange={(event) => setField('price', event.target.value)} className={inputClassName} inputMode="decimal" />
           </Field>
-          <Field label="Quantity" error={errors.quantity}>
+          <Field label="Miqdor" error={errors.quantity}>
             <input value={values.quantity} onChange={(event) => setField('quantity', event.target.value)} className={inputClassName} inputMode="numeric" />
           </Field>
-          <Field label="Status">
+          <Field label="Holat">
             <select value={values.status} onChange={(event) => setField('status', event.target.value as ProductFormValues['status'])} className={inputClassName}>
-              <option value="active">Active</option>
-              <option value="draft">Draft</option>
-              <option value="out_of_stock">Out of stock</option>
-              <option value="archived">Archived</option>
+              <option value="active">Faol</option>
+              <option value="draft">Qoralama</option>
+              <option value="out_of_stock">Tugagan</option>
+              <option value="archived">Arxiv</option>
             </select>
           </Field>
-          <Field label="Image URL or data URI">
+          <Field label="Rasm manzili yoki data URI">
             <input value={values.image} onChange={(event) => setField('image', event.target.value)} className={inputClassName} />
           </Field>
         </div>
 
-        <Field label="Description">
+        <Field label="Tavsif">
           <textarea
             value={values.description}
             onChange={(event) => setField('description', event.target.value)}
@@ -114,14 +114,14 @@ export function ProductForm({ mode, product, submitting, onCancel, onSubmit }: P
 
         <div className="flex items-center justify-end gap-3 pt-2">
           <button type="button" onClick={onCancel} className="rounded-[12px] border border-[#e2dbd0] px-4 py-3 text-sm font-semibold text-[#55606d]">
-            Cancel
+            Bekor qilish
           </button>
           <button
             type="submit"
             disabled={submitting}
             className="rounded-[12px] bg-[#36b7a9] px-5 py-3 text-sm font-semibold text-white transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-70"
           >
-            {submitting ? 'Saving...' : mode === 'create' ? 'Create product' : 'Save changes'}
+            {submitting ? 'Saqlanmoqda...' : mode === 'create' ? "Mahsulot qo'shish" : "O'zgarishlarni saqlash"}
           </button>
         </div>
       </form>

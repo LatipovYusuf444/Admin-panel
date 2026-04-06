@@ -19,7 +19,7 @@ function formatDate(value: string) {
 const paymentMethodLabel = {
   cash: 'Naqd',
   card: 'Karta',
-  transfer: 'O‘tkazma',
+  transfer: "O'tkazma",
 } as const
 
 export function OrdersTable({ orders, selectedOrderId, onView }: OrdersTableProps) {
@@ -31,12 +31,12 @@ export function OrdersTable({ orders, selectedOrderId, onView }: OrdersTableProp
             <tr>
               <th className="px-5 py-4">Buyurtma</th>
               <th className="px-5 py-4">Mijoz</th>
-              <th className="px-5 py-4">Items</th>
+              <th className="px-5 py-4">Mahsulotlar soni</th>
               <th className="px-5 py-4">Jami summa</th>
-              <th className="px-5 py-4">To‘lov</th>
+              <th className="px-5 py-4">To'lov</th>
               <th className="px-5 py-4">Buyurtma holati</th>
               <th className="px-5 py-4">Sana</th>
-              <th className="px-5 py-4 text-right">Action</th>
+              <th className="px-5 py-4 text-right">Amal</th>
             </tr>
           </thead>
           <tbody>
@@ -48,7 +48,7 @@ export function OrdersTable({ orders, selectedOrderId, onView }: OrdersTableProp
                   <div className="mt-1 text-xs text-[#8b95a1]">{order.phone}</div>
                 </td>
                 <td className="px-5 py-4">{order.itemsCount} ta</td>
-                <td className="px-5 py-4 font-semibold text-[#34414f]">{formatAmount(order.totalAmount)} so‘m</td>
+                <td className="px-5 py-4 font-semibold text-[#34414f]">{formatAmount(order.totalAmount)} so'm</td>
                 <td className="px-5 py-4">
                   <div className="mb-2 text-xs text-[#7a8592]">{paymentMethodLabel[order.paymentMethod]}</div>
                   <PaymentStatusBadge status={order.paymentStatus} />
@@ -61,7 +61,7 @@ export function OrdersTable({ orders, selectedOrderId, onView }: OrdersTableProp
                     onClick={() => onView(order)}
                     className="rounded-[10px] bg-[#36b7a9] px-3 py-2 text-xs font-semibold text-white transition hover:brightness-105"
                   >
-                    Ko‘rish
+                    Ko'rish
                   </button>
                 </td>
               </tr>

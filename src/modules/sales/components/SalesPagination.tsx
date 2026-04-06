@@ -20,9 +20,9 @@ export function SalesPagination({ page, pageSize, totalItems, totalPages, onPage
           <option value={9}>9 / page</option>
           <option value={12}>12 / page</option>
         </select>
-        <button type="button" onClick={() => onPageChange(Math.max(1, page - 1))} disabled={page === 1} className="rounded-[12px] border border-[#e2dbd0] px-3 py-2 disabled:opacity-45">Prev</button>
+        <button type="button" onClick={() => onPageChange(Math.max(1, page - 1))} disabled={page === 1} className="rounded-[12px] border border-[#e2dbd0] px-3 py-2 disabled:opacity-45">Oldingi</button>
         <span className="min-w-20 text-center font-medium text-[#34414f]">{page} / {totalPages}</span>
-        <button type="button" onClick={() => onPageChange(Math.min(totalPages, page + 1))} disabled={page === totalPages} className="rounded-[12px] border border-[#e2dbd0] px-3 py-2 disabled:opacity-45">Next</button>
+        <button type="button" onClick={() => onPageChange(Math.min(totalPages, page + 1))} disabled={page === totalPages} className="rounded-[12px] border border-[#e2dbd0] px-3 py-2 disabled:opacity-45">Keyingi</button>
       </div>
     </div>
   )

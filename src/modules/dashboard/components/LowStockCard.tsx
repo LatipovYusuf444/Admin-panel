@@ -8,7 +8,7 @@ export function LowStockCard({ items }: LowStockCardProps) {
   return (
     <div className="rounded-[20px] border border-[#e0ddd7] bg-white shadow-[0_8px_28px_rgba(47,58,62,0.06)]">
       <div className="border-b border-[#ece6dc] px-5 py-4">
-        <h3 className="text-lg font-semibold text-[#31404d]">Low stock alert</h3>
+        <h3 className="text-lg font-semibold text-[#31404d]">Kam qolgan mahsulotlar</h3>
       </div>
       <div className="space-y-3 px-5 py-4">
         {items.map((item) => (

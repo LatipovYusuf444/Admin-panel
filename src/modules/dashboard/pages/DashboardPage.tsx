@@ -21,7 +21,7 @@ export function DashboardPage() {
     return (
       <DashboardState
         variant="error"
-        title="Dashboard yuklanmadi"
+        title="Bosh sahifa yuklanmadi"
         description={error}
         actionLabel="Qayta urinish"
         onAction={reload}
@@ -33,8 +33,8 @@ export function DashboardPage() {
     return (
       <DashboardState
         variant="empty"
-        title="Dashboard bo‘sh"
-        description="Hozircha umumiy summary ma’lumotlari topilmadi."
+        title="Bosh sahifa bo'sh"
+        description="Hozircha umumiy ma'lumotlar topilmadi."
         actionLabel="Qayta yuklash"
         onAction={reload}
       />
@@ -48,8 +48,8 @@ export function DashboardPage() {
 
       <div className="grid gap-6 xl:grid-cols-[1.35fr_0.95fr]">
         <DashboardChartCard
-          title="Monthly revenue trend"
-          subtitle="Oylik tushum dinamikasi uchun chart placeholder"
+          title="Oylik tushum dinamikasi"
+          subtitle="Oylik tushum uchun grafik joyi"
           series={data.chartSeries}
         />
         <QuickActionsCard items={data.quickActions} />
@@ -68,14 +68,14 @@ export function DashboardPage() {
           profit={data.incomeExpense.profit}
         />
         <DashboardChartCard
-          title="Today vs month"
-          subtitle="Bugungi savdo va oylik revenue ko‘rinishi"
+          title="Bugun va oy bo'yicha"
+          subtitle="Bugungi savdo va oylik tushum ko'rinishi"
           series={[
             { label: 'Bugun', value: Math.max(1, data.todaySales / 1000000) },
-            { label: 'Revenue', value: Math.max(1, data.monthlyRevenue / 1000000) },
-            { label: 'Income', value: Math.max(1, data.totalIncome / 1000000) },
-            { label: 'Expense', value: Math.max(1, data.totalExpense / 1000000) },
-            { label: 'Profit', value: Math.max(1, data.profit / 1000000) },
+            { label: 'Tushum', value: Math.max(1, data.monthlyRevenue / 1000000) },
+            { label: 'Kirim', value: Math.max(1, data.totalIncome / 1000000) },
+            { label: 'Chiqim', value: Math.max(1, data.totalExpense / 1000000) },
+            { label: 'Foyda', value: Math.max(1, data.profit / 1000000) },
           ]}
         />
       </div>

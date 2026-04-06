@@ -8,7 +8,7 @@ type QuickActionsCardProps = {
 export function QuickActionsCard({ items }: QuickActionsCardProps) {
   return (
     <div className="rounded-[20px] border border-[#e0ddd7] bg-white p-5 shadow-[0_8px_28px_rgba(47,58,62,0.06)]">
-      <h3 className="text-lg font-semibold text-[#31404d]">Quick actions</h3>
+      <h3 className="text-lg font-semibold text-[#31404d]">Tezkor amallar</h3>
       <div className="mt-5 grid gap-3">
         {items.map((item) => (
           <button

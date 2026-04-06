@@ -14,7 +14,7 @@ export function DashboardChartCard({ title, subtitle, series }: DashboardChartCa
           <h3 className="text-lg font-semibold text-[#31404d]">{title}</h3>
           <p className="mt-1 text-sm text-[#73808c]">{subtitle}</p>
         </div>
-        <span className="rounded-full bg-[#eef8f5] px-3 py-1 text-xs font-semibold text-[#2f877d]">Chart preview</span>
+        <span className="rounded-full bg-[#eef8f5] px-3 py-1 text-xs font-semibold text-[#2f877d]">Grafik ko'rinishi</span>
       </div>
 
       <div className="mt-6 flex h-[220px] items-end gap-4 rounded-[18px] bg-[linear-gradient(180deg,#f7f5f1_0%,#fcfbf8_100%)] px-4 py-4">

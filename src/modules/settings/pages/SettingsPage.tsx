@@ -17,7 +17,7 @@ export function SettingsPage() {
     return (
       <SettingsState
         variant="error"
-        title="Settings yuklanmadi"
+        title="Sozlamalar yuklanmadi"
         description={error}
         actionLabel="Qayta urinish"
         onAction={reload}
@@ -29,7 +29,7 @@ export function SettingsPage() {
     return (
       <SettingsState
         variant="empty"
-        title="Settings bo‘sh"
+        title="Sozlamalar bo'sh"
         description="Hozircha sozlamalar topilmadi."
         actionLabel="Qayta yuklash"
         onAction={reload}
@@ -42,9 +42,9 @@ export function SettingsPage() {
       <SettingsHeader onSave={persistSettings} saving={saving} saveMessage={saveMessage} />
 
       <div className="grid gap-6 xl:grid-cols-2">
-        <SettingsCard title="Company info" description="Kompaniya identifikatsiyasi va aloqa ma’lumotlari">
+        <SettingsCard title="Kompaniya ma'lumotlari" description="Kompaniya identifikatsiyasi va aloqa ma'lumotlari">
           <div className="grid gap-4">
-            <SettingsField label="Company name">
+            <SettingsField label="Kompaniya nomi">
               <input
                 value={settings.company.companyName}
                 onChange={(event) =>
@@ -56,7 +56,7 @@ export function SettingsPage() {
                 className={settingsInputClassName}
               />
             </SettingsField>
-            <SettingsField label="Company phone">
+            <SettingsField label="Kompaniya telefoni">
               <input
                 value={settings.company.companyPhone}
                 onChange={(event) =>
@@ -68,7 +68,7 @@ export function SettingsPage() {
                 className={settingsInputClassName}
               />
             </SettingsField>
-            <SettingsField label="Company address">
+            <SettingsField label="Kompaniya manzili">
               <input
                 value={settings.company.companyAddress}
                 onChange={(event) =>
@@ -80,7 +80,7 @@ export function SettingsPage() {
                 className={settingsInputClassName}
               />
             </SettingsField>
-            <SettingsField label="Logo placeholder">
+            <SettingsField label="Logo joyi">
               <input
                 value={settings.company.companyLogo}
                 onChange={(event) =>
@@ -89,16 +89,16 @@ export function SettingsPage() {
                     company: { ...current.company, companyLogo: event.target.value },
                   }))
                 }
-                placeholder="Logo URL yoki placeholder"
+                placeholder="Logo URL yoki vaqtinchalik joy"
                 className={settingsInputClassName}
               />
             </SettingsField>
           </div>
         </SettingsCard>
 
-        <SettingsCard title="Currency va NDS" description="Standart valyuta va soliq konfiguratsiyasi">
+        <SettingsCard title="Valyuta va NDS" description="Asosiy valyuta va soliq sozlamalari">
           <div className="grid gap-4">
-            <SettingsField label="Default currency">
+            <SettingsField label="Asosiy valyuta">
               <select
                 value={settings.finance.currency}
                 onChange={(event) =>
@@ -114,7 +114,7 @@ export function SettingsPage() {
                 <option value="EUR">EUR</option>
               </select>
             </SettingsField>
-            <SettingsField label="Tax / NDS percent">
+            <SettingsField label="NDS foizi">
               <input
                 value={settings.finance.taxPercent}
                 onChange={(event) =>
@@ -127,8 +127,8 @@ export function SettingsPage() {
               />
             </SettingsField>
             <ToggleRow
-              label="NDS ni default qo‘llash"
-              description="Yangi invoice va orderlarda NDS avtomatik belgilansin"
+              label="NDS ni standart qo'llash"
+              description="Yangi hisob-faktura va buyurtmalarda NDS avtomatik belgilansin"
               checked={settings.finance.includeVat}
               onChange={(checked) =>
                 updateSettings((current) => ({
@@ -140,10 +140,10 @@ export function SettingsPage() {
           </div>
         </SettingsCard>
 
-        <SettingsCard title="Notification settings" description="Ichki panel ogohlantirishlari va servis xabarlari">
+        <SettingsCard title="Bildirishnoma sozlamalari" description="Ichki panel ogohlantirishlari va xizmat xabarlari">
           <div className="grid gap-3">
             <ToggleRow
-              label="Email alerts"
+              label="Email ogohlantirishlari"
               description="Muhim holatlar email orqali yuborilsin"
               checked={settings.notifications.emailAlerts}
               onChange={(checked) =>
@@ -154,7 +154,7 @@ export function SettingsPage() {
               }
             />
             <ToggleRow
-              label="SMS alerts"
+              label="SMS ogohlantirishlari"
               description="Shoshilinch bildirishnomalar SMS orqali yuborilsin"
               checked={settings.notifications.smsAlerts}
               onChange={(checked) =>
@@ -165,8 +165,8 @@ export function SettingsPage() {
               }
             />
             <ToggleRow
-              label="Telegram alerts"
-              description="Telegram kanal yoki botga signal yuborish"
+              label="Telegram ogohlantirishlari"
+              description="Telegram kanal yoki botga bildirishnoma yuborish"
               checked={settings.notifications.telegramAlerts}
               onChange={(checked) =>
                 updateSettings((current) => ({
@@ -176,8 +176,8 @@ export function SettingsPage() {
               }
             />
             <ToggleRow
-              label="Low stock alerts"
-              description="Kam qolgan stock uchun avtomatik ogohlantirish"
+              label="Kam qolgan zaxira ogohlantirishlari"
+              description="Kam qolgan mahsulotlar uchun avtomatik ogohlantirish"
               checked={settings.notifications.lowStockAlerts}
               onChange={(checked) =>
                 updateSettings((current) => ({
@@ -189,9 +189,9 @@ export function SettingsPage() {
           </div>
         </SettingsCard>
 
-        <SettingsCard title="Printer / receipt settings" description="Chek formatlari va printer placeholder sozlamalari">
+        <SettingsCard title="Printer va chek sozlamalari" description="Chek formati va printer uchun asosiy sozlamalar">
           <div className="grid gap-4">
-            <SettingsField label="Printer name">
+            <SettingsField label="Printer nomi">
               <input
                 value={settings.printer.printerName}
                 onChange={(event) =>
@@ -203,7 +203,7 @@ export function SettingsPage() {
                 className={settingsInputClassName}
               />
             </SettingsField>
-            <SettingsField label="Receipt footer">
+            <SettingsField label="Chek pastki matni">
               <textarea
                 value={settings.printer.receiptFooter}
                 onChange={(event) =>
@@ -217,7 +217,7 @@ export function SettingsPage() {
               />
             </SettingsField>
             <ToggleRow
-              label="Auto print receipt"
+              label="Chekni avtomatik chop etish"
               description="Savdo yakunlangach chek avtomatik chop etilsin"
               checked={settings.printer.autoPrintReceipt}
               onChange={(checked) =>
@@ -231,9 +231,9 @@ export function SettingsPage() {
         </SettingsCard>
       </div>
 
-      <SettingsCard title="Integrations placeholder" description="Telegram, SMS va accounting integratsiyalar uchun tayyor joy">
+      <SettingsCard title="Integratsiyalar" description="Telegram, SMS va buxgalteriya integratsiyalari uchun tayyor bo'lim">
         <div className="grid gap-4 md:grid-cols-3">
-          <SettingsField label="Telegram integration">
+          <SettingsField label="Telegram integratsiyasi">
             <input
               value={settings.integrations.telegramBot}
               onChange={(event) =>
@@ -245,7 +245,7 @@ export function SettingsPage() {
               className={settingsInputClassName}
             />
           </SettingsField>
-          <SettingsField label="SMS provider">
+          <SettingsField label="SMS xizmati">
             <input
               value={settings.integrations.smsProvider}
               onChange={(event) =>
@@ -257,7 +257,7 @@ export function SettingsPage() {
               className={settingsInputClassName}
             />
           </SettingsField>
-          <SettingsField label="Accounting sync">
+          <SettingsField label="Buxgalteriya sinxronizatsiyasi">
             <input
               value={settings.integrations.accountingSync}
               onChange={(event) =>
@@ -278,7 +278,7 @@ export function SettingsPage() {
             disabled={saving}
             className="rounded-[14px] bg-[#36b7a9] px-5 py-3 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(54,183,169,0.18)] transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-70"
           >
-            {saving ? 'Saqlanmoqda...' : 'Sectionni saqlash'}
+            {saving ? 'Saqlanmoqda...' : "Bo'limni saqlash"}
           </button>
         </div>
       </SettingsCard>

@@ -11,11 +11,11 @@ function formatAmount(value: number) {
 export function FinanceSummaryCard({ income, expense, profit }: FinanceSummaryCardProps) {
   return (
     <div className="rounded-[20px] border border-[#e0ddd7] bg-white p-5 shadow-[0_8px_28px_rgba(47,58,62,0.06)]">
-      <h3 className="text-lg font-semibold text-[#31404d]">Income / Expense summary</h3>
+      <h3 className="text-lg font-semibold text-[#31404d]">Kirim va chiqim hisoboti</h3>
       <div className="mt-5 space-y-4">
-        <SummaryRow label="Kirim" value={`${formatAmount(income)} so‘m`} tone="text-emerald-700" />
-        <SummaryRow label="Chiqim" value={`${formatAmount(expense)} so‘m`} tone="text-rose-700" />
-        <SummaryRow label="Foyda" value={`${formatAmount(profit)} so‘m`} tone="text-[#2f6467]" />
+        <SummaryRow label="Kirim" value={`${formatAmount(income)} so'm`} tone="text-emerald-700" />
+        <SummaryRow label="Chiqim" value={`${formatAmount(expense)} so'm`} tone="text-rose-700" />
+        <SummaryRow label="Foyda" value={`${formatAmount(profit)} so'm`} tone="text-[#2f6467]" />
       </div>
     </div>
   )

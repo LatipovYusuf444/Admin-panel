@@ -18,7 +18,7 @@ export function ReportsPage() {
     return (
       <ReportsState
         variant="error"
-        title="Reports yuklanmadi"
+        title="Hisobotlar yuklanmadi"
         description={error}
         actionLabel="Qayta urinish"
         onAction={reload}
@@ -29,12 +29,12 @@ export function ReportsPage() {
   if (!data || data.rows.length === 0) {
     return (
       <div className="space-y-6">
-        <ReportsHeader title="Reports main page" subtitle="Sales, warehouse va finance hisobotlari bir markazda." onRefresh={reload} />
+        <ReportsHeader title="Hisobotlar sahifasi" subtitle="Savdo, ombor va moliya hisobotlari bir markazda." onRefresh={reload} />
         <ReportsToolbar filters={filters} onFiltersChange={updateFilters} />
         <ReportsState
           variant="empty"
-          title="Hisobot bo‘sh"
-          description="Hozirgi filter bo‘yicha hisobot satrlari topilmadi."
+          title="Hisobot bo'sh"
+          description="Hozirgi filter bo'yicha hisobot satrlari topilmadi."
           actionLabel="Qayta yuklash"
           onAction={reload}
         />

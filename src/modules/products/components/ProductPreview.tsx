@@ -24,7 +24,7 @@ export function ProductPreview({ product, onEdit, onAddProduct }: ProductPreview
   if (!product) {
     return (
       <div className="rounded-[20px] border border-[#e3ddd3] bg-white p-6 shadow-[0_8px_28px_rgba(47,58,62,0.06)]">
-        <h3 className="text-lg font-semibold text-[#34414f]">Product preview</h3>
+        <h3 className="text-lg font-semibold text-[#34414f]">Mahsulot ko'rinishi</h3>
         <p className="mt-2 text-sm leading-6 text-[#6d7783]">
           Jadvaldan biror mahsulotni tanlang yoki yangi mahsulot qo&apos;shib preview panelni to&apos;ldiring.
         </p>
@@ -33,7 +33,7 @@ export function ProductPreview({ product, onEdit, onAddProduct }: ProductPreview
           onClick={onAddProduct}
           className="mt-5 rounded-[12px] bg-[#36b7a9] px-4 py-3 text-sm font-semibold text-white transition hover:brightness-105"
         >
-          Add product
+          Mahsulot qo'shish
         </button>
       </div>
     )
@@ -56,12 +56,12 @@ export function ProductPreview({ product, onEdit, onAddProduct }: ProductPreview
       <p className="mt-5 text-sm leading-6 text-[#5f6b78]">{product.description}</p>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        <InfoItem label="Category" value={product.category} />
-        <InfoItem label="Price" value={formatPrice(product.price)} />
+        <InfoItem label="Kategoriya" value={product.category} />
+        <InfoItem label="Narx" value={formatPrice(product.price)} />
         <InfoItem label="SKU" value={product.sku} />
         <InfoItem label="Barcode" value={product.barcode} />
-        <InfoItem label="Stock" value={`${product.quantity} units`} />
-        <InfoItem label="Created" value={formatDate(product.created_at)} />
+        <InfoItem label="Zaxira" value={`${product.quantity} dona`} />
+        <InfoItem label="Yaratilgan" value={formatDate(product.created_at)} />
       </div>
 
       <button
@@ -69,7 +69,7 @@ export function ProductPreview({ product, onEdit, onAddProduct }: ProductPreview
         onClick={() => onEdit(product)}
         className="mt-6 w-full rounded-[12px] bg-[#eef8f5] px-4 py-3 text-sm font-semibold text-[#2f877d] transition hover:bg-[#e3f4ef]"
       >
-        Edit this product
+        Shu mahsulotni tahrirlash
       </button>
     </div>
   )

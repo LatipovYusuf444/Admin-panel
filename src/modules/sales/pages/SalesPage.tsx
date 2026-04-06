@@ -45,7 +45,7 @@ export function SalesPage() {
     return (
       <SalesState
         variant="error"
-        title="Sales yuklanmadi"
+        title="Savdo bo'limi yuklanmadi"
         description={error}
         actionLabel="Qayta urinish"
         onAction={reload}

@@ -17,7 +17,7 @@ export function PendingPaymentsSection({ items }: PendingPaymentsSectionProps) {
       </div>
       <div className="space-y-3 px-5 py-4">
         {items.length === 0 ? (
-          <div className="rounded-[14px] bg-[#f8f6f1] px-4 py-5 text-sm text-[#72808c]">Pending to‘lovlar yo‘q</div>
+          <div className="rounded-[14px] bg-[#f8f6f1] px-4 py-5 text-sm text-[#72808c]">Kutilayotgan to'lovlar yo'q</div>
         ) : (
           items.map((item) => (
             <div key={item.id} className="flex items-center justify-between gap-4 rounded-[16px] border border-[#ece6dc] px-4 py-4">

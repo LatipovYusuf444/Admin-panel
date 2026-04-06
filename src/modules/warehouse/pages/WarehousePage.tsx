@@ -31,7 +31,7 @@ export function WarehousePage() {
     return (
       <WarehouseState
         variant="error"
-        title="Warehouse yuklanmadi"
+        title="Ombor bo'limi yuklanmadi"
         description={error}
         actionLabel="Qayta urinish"
         onAction={reload}
@@ -48,7 +48,7 @@ export function WarehousePage() {
       {stock.length === 0 ? (
         <WarehouseState
           variant="empty"
-          title="Warehouse bo‘sh ko‘rinyapti"
+          title="Ombor bo'sh ko'rinyapti"
           description="Qidiruv yoki filtr natijasida stock yozuvlari topilmadi. Filtrlarni tozalab yana tekshirib ko‘ring."
           actionLabel="Qayta yuklash"
           onAction={reload}

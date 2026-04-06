@@ -21,7 +21,7 @@ export function ProductsPagination({
   return (
     <div className="flex flex-col gap-4 rounded-[20px] border border-[#e3ddd3] bg-white px-5 py-4 text-sm text-[#60707e] shadow-[0_8px_28px_rgba(47,58,62,0.06)] sm:flex-row sm:items-center sm:justify-between">
       <span>
-        Showing {start}-{end} of {totalItems} products
+        Ko'rsatilmoqda: {start}-{end} / {totalItems} mahsulot
       </span>
 
       <div className="flex items-center gap-3">
@@ -30,9 +30,9 @@ export function ProductsPagination({
           onChange={(event) => onPageSizeChange(Number(event.target.value))}
           className="rounded-[12px] border border-[#e2dbd0] bg-[#faf8f4] px-3 py-2 text-[#44505d] outline-none"
         >
-          <option value={6}>6 / page</option>
-          <option value={9}>9 / page</option>
-          <option value={12}>12 / page</option>
+          <option value={6}>6 / sahifa</option>
+          <option value={9}>9 / sahifa</option>
+          <option value={12}>12 / sahifa</option>
         </select>
 
         <div className="flex items-center gap-2">
@@ -42,7 +42,7 @@ export function ProductsPagination({
             disabled={page === 1}
             className="rounded-[12px] border border-[#e2dbd0] px-3 py-2 text-[#44505d] transition disabled:cursor-not-allowed disabled:opacity-45 hover:bg-[#f4f8f7]"
           >
-            Prev
+            Oldingi
           </button>
           <span className="min-w-20 text-center font-medium text-[#34414f]">
             {page} / {totalPages}
@@ -53,7 +53,7 @@ export function ProductsPagination({
             disabled={page === totalPages}
             className="rounded-[12px] border border-[#e2dbd0] px-3 py-2 text-[#44505d] transition disabled:cursor-not-allowed disabled:opacity-45 hover:bg-[#f4f8f7]"
           >
-            Next
+            Keyingi
           </button>
         </div>
       </div>

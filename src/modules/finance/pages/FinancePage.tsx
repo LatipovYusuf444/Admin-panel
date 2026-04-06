@@ -29,7 +29,7 @@ export function FinancePage() {
     return (
       <FinanceState
         variant="error"
-        title="Finance yuklanmadi"
+        title="Moliya bo'limi yuklanmadi"
         description={error}
         actionLabel="Qayta urinish"
         onAction={reload}

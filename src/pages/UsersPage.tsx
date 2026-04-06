@@ -54,18 +54,18 @@ export function UsersPage({
             onClick={() => onSubscriptionAction('reset')}
             className="text-[14px] text-[#68717a] transition hover:text-[#39b8aa]"
           >
-            Edit subscription management access
+            Obuna boshqaruvini tahrirlash
           </button>
         </div>
 
         <div className="px-6 py-7">
           <div className="space-y-6">
             <div className="grid grid-cols-[160px_minmax(0,1fr)] items-center gap-8">
-              <span className="text-[16px] text-[#505965]">Users</span>
+              <span className="text-[16px] text-[#505965]">Foydalanuvchilar</span>
               <div className="relative h-11 overflow-hidden rounded-[4px] border border-[#ece7df] bg-white">
                 <div className="absolute inset-y-0 left-0 bg-[#c9f0ef]" style={{ width: `${Math.min(100, (users.filter((user) => user.active).length / userLimit) * 100)}%` }} />
                 <div className="absolute inset-0 flex items-center justify-end px-6 text-[16px] text-[#4d5964]">
-                  {users.filter((user) => user.active).length} / {userLimit} users
+                  {users.filter((user) => user.active).length} / {userLimit} foydalanuvchi
                 </div>
               </div>
             </div>
@@ -104,7 +104,7 @@ export function UsersPage({
             <input
               value={userQuery}
               onChange={(event) => onUserQueryChange(event.target.value)}
-              placeholder="Foyiyal!"
+              placeholder="Foydalanuvchini qidiring"
               className="max-w-[240px] rounded-[4px] border border-[#e7e2d9] bg-white px-4 py-2.5 text-[#55606d] outline-none placeholder:text-[#9aa2ad]"
             />
             <div>Rollar</div>
@@ -128,7 +128,7 @@ export function UsersPage({
           ))}
 
           <div className="flex items-center justify-end gap-4 pt-4 text-[14px] text-[#66707d]">
-            <span>Korsatilyapti {(page - 1) * pageSize + 1} - {Math.min(totalItems, page * pageSize)} / jami {totalItems}</span>
+            <span>Ko'rsatilmoqda {(page - 1) * pageSize + 1} - {Math.min(totalItems, page * pageSize)} / jami {totalItems}</span>
             <select
               value={pageSize}
               onChange={(event) => onPageSizeChange(Number(event.target.value))}

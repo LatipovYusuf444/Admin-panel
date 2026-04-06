@@ -16,7 +16,7 @@ export function RecentOrdersCard({ items }: RecentOrdersCardProps) {
   return (
     <div className="rounded-[20px] border border-[#e0ddd7] bg-white shadow-[0_8px_28px_rgba(47,58,62,0.06)]">
       <div className="border-b border-[#ece6dc] px-5 py-4">
-        <h3 className="text-lg font-semibold text-[#31404d]">So‘nggi buyurtmalar</h3>
+        <h3 className="text-lg font-semibold text-[#31404d]">So'nggi buyurtmalar</h3>
       </div>
       <div className="space-y-3 px-5 py-4">
         {items.map((item) => (
@@ -26,7 +26,7 @@ export function RecentOrdersCard({ items }: RecentOrdersCardProps) {
               <div className="mt-1 text-sm text-[#73808c]">{item.customerName}</div>
             </div>
             <div className="text-right">
-              <div className="font-semibold text-[#31404d]">{formatAmount(item.totalAmount)} so‘m</div>
+              <div className="font-semibold text-[#31404d]">{formatAmount(item.totalAmount)} so'm</div>
               <div className="mt-1 text-xs text-[#7f8b97]">{item.status} · {formatDate(item.createdDate)}</div>
             </div>
           </div>
