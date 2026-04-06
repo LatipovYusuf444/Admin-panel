@@ -6,7 +6,13 @@ import { useAdminSession } from './hooks/useAdminSession'
 import { navigate, usePathname } from './hooks/usePathname'
 import { translations } from './i18n/translations'
 import { BillingPage } from './pages/BillingPage'
+import { FinancePage } from './modules/finance/pages/FinancePage'
 import { LoginPage } from './pages/LoginPage'
+import { ProductsPage } from './modules/products/pages/ProductsPage'
+import { ReportsPage } from './modules/reports/pages/ReportsPage'
+import { SalesPage } from './modules/sales/pages/SalesPage'
+import { SettingsPage } from './modules/settings/pages/SettingsPage'
+import { WarehousePage } from './modules/warehouse/pages/WarehousePage'
 import { OverviewPage } from './pages/OverviewPage'
 import { SecurityPage } from './pages/SecurityPage'
 import { UsersPage } from './pages/UsersPage'
@@ -15,6 +21,12 @@ import type { InvoiceRecord, SectionId, SecurityItem, SubscriptionPlan, UserReco
 const sectionByPath: Record<string, SectionId> = {
   '/overview': 'overview',
   '/users': 'users',
+  '/products': 'products',
+  '/warehouse': 'warehouse',
+  '/sales': 'sales',
+  '/finance': 'finance',
+  '/reports': 'reports',
+  '/settings': 'settings',
   '/billing': 'billing',
   '/security': 'security',
 }
@@ -156,6 +168,12 @@ export function AppRouter() {
           }}
         />
       ) : null}
+      {activeSection === 'products' ? <ProductsPage /> : null}
+      {activeSection === 'warehouse' ? <WarehousePage /> : null}
+      {activeSection === 'sales' ? <SalesPage /> : null}
+      {activeSection === 'finance' ? <FinancePage /> : null}
+      {activeSection === 'reports' ? <ReportsPage /> : null}
+      {activeSection === 'settings' ? <SettingsPage /> : null}
       {activeSection === 'billing' ? (
         <BillingPage
           translation={translation}

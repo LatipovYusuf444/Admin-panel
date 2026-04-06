@@ -1,6 +1,6 @@
 export type Language = 'uz' | 'ru' | 'en'
 
-export type SectionId = 'overview' | 'users' | 'billing' | 'security'
+export type SectionId = 'overview' | 'users' | 'products' | 'warehouse' | 'sales' | 'finance' | 'reports' | 'settings' | 'billing' | 'security'
 
 export type AdminAccount = {
   email: string
@@ -65,7 +65,7 @@ export type TranslationSchema = {
   panelSubtitle: string
   signedInAs: string
   signOut: string
-  sections: Record<SectionId, string>
+  sections: Record<string, string>
   stats: {
     revenue: string
     users: string
@@ -84,8 +84,8 @@ export type TranslationSchema = {
   }
   activityTitle: string
   activity: string[]
-  pageLabels: Record<SectionId, string>
-  pageDescriptions: Record<SectionId, string>
+  pageLabels: Record<string, string>
+  pageDescriptions: Record<string, string>
   usersPage: {
     admins: string
     activeNow: string

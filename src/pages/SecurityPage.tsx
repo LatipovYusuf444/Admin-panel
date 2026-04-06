@@ -6,7 +6,7 @@ type SecurityPageProps = {
   onToggleItem: (id: number) => void
 }
 
-export function SecurityPage({ items }: SecurityPageProps) {
+export function SecurityPage({ items, onToggleItem }: SecurityPageProps) {
   return (
     <div className="space-y-6">
       <div className="rounded-[18px] border border-[#e6e0d8] bg-white p-6 shadow-[0_8px_28px_rgba(47,58,62,0.06)]">

@@ -75,12 +75,102 @@ export function DashboardShell({
                 <span>Mening ERP Plus</span>
               </button>
 
+              <button
+                type="button"
+                onClick={() => navigate('/products')}
+                className={`flex w-full items-center gap-3 rounded-[14px] px-4 py-3 text-left text-[15px] transition ${
+                  activeSection === 'products' ? 'bg-[#3f7d74] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]' : 'text-white/88 hover:bg-white/7'
+                }`}
+              >
+                <span className="text-sm text-[#f4e28c]">#</span>
+                <span>Products</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => navigate('/warehouse')}
+                className={`flex w-full items-center gap-3 rounded-[14px] px-4 py-3 text-left text-[15px] transition ${
+                  activeSection === 'warehouse' ? 'bg-[#3f7d74] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]' : 'text-white/88 hover:bg-white/7'
+                }`}
+              >
+                <span className="text-sm text-[#8fd1ff]">O</span>
+                <span>Warehouse</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => navigate('/sales')}
+                className={`flex w-full items-center gap-3 rounded-[14px] px-4 py-3 text-left text-[15px] transition ${
+                  activeSection === 'sales' ? 'bg-[#3f7d74] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]' : 'text-white/88 hover:bg-white/7'
+                }`}
+              >
+                <span className="text-sm text-[#ffb7a3]">S</span>
+                <span>Sales</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => navigate('/finance')}
+                className={`flex w-full items-center gap-3 rounded-[14px] px-4 py-3 text-left text-[15px] transition ${
+                  activeSection === 'finance' ? 'bg-[#3f7d74] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]' : 'text-white/88 hover:bg-white/7'
+                }`}
+              >
+                <span className="text-sm text-[#98f0c9]">F</span>
+                <span>Finance</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => navigate('/reports')}
+                className={`flex w-full items-center gap-3 rounded-[14px] px-4 py-3 text-left text-[15px] transition ${
+                  activeSection === 'reports' ? 'bg-[#3f7d74] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]' : 'text-white/88 hover:bg-white/7'
+                }`}
+              >
+                <span className="text-sm text-[#d5b7ff]">R</span>
+                <span>Reports</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => navigate('/settings')}
+                className={`flex w-full items-center gap-3 rounded-[14px] px-4 py-3 text-left text-[15px] transition ${
+                  activeSection === 'settings' ? 'bg-[#3f7d74] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]' : 'text-white/88 hover:bg-white/7'
+                }`}
+              >
+                <span className="text-sm text-[#f2d59f]">G</span>
+                <span>Settings</span>
+              </button>
+
               <div className="rounded-[14px] px-4 py-3 text-white/88">
                 <div className="flex items-center gap-3 text-[15px]">
                   <span className="text-xs">⌄</span>
                   <span>Tizimni boshqarish</span>
                 </div>
                 <div className="mt-4 space-y-3 pl-6 text-[14px] text-white/78">
+                  <button type="button" onClick={() => navigate('/products')} className="flex w-full items-center gap-3 text-left hover:text-white">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#f0d56f]/60 text-[11px] text-[#f0d56f]">P</span>
+                    <span>Mahsulotlar</span>
+                  </button>
+                  <button type="button" onClick={() => navigate('/warehouse')} className="flex w-full items-center gap-3 text-left hover:text-white">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#8fd1ff]/60 text-[11px] text-[#8fd1ff]">O</span>
+                    <span>Ombor</span>
+                  </button>
+                  <button type="button" onClick={() => navigate('/sales')} className="flex w-full items-center gap-3 text-left hover:text-white">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#ffb7a3]/60 text-[11px] text-[#ffb7a3]">S</span>
+                    <span>Savdo</span>
+                  </button>
+                  <button type="button" onClick={() => navigate('/finance')} className="flex w-full items-center gap-3 text-left hover:text-white">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#98f0c9]/60 text-[11px] text-[#98f0c9]">F</span>
+                    <span>Moliya</span>
+                  </button>
+                  <button type="button" onClick={() => navigate('/reports')} className="flex w-full items-center gap-3 text-left hover:text-white">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#d5b7ff]/60 text-[11px] text-[#d5b7ff]">R</span>
+                    <span>Hisobotlar</span>
+                  </button>
+                  <button type="button" onClick={() => navigate('/settings')} className="flex w-full items-center gap-3 text-left hover:text-white">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#f2d59f]/60 text-[11px] text-[#f2d59f]">G</span>
+                    <span>Sozlamalar</span>
+                  </button>
                   <button type="button" onClick={() => navigate('/billing')} className="flex w-full items-center gap-3 text-left hover:text-white">
                     <span className="flex h-5 w-5 items-center justify-center rounded-full border border-[#d47fe8]/60 text-[11px] text-[#d47fe8]">5</span>
                     <span>Obuna</span>
@@ -109,10 +199,14 @@ export function DashboardShell({
             </div>
           </nav>
 
-          <div className="mt-auto flex items-center justify-between border-t border-white/10 px-6 py-5 text-white/88">
+          <button
+            type="button"
+            onClick={() => navigate('/settings')}
+            className="mt-auto flex items-center justify-between border-t border-white/10 px-6 py-5 text-white/88 transition hover:bg-white/5"
+          >
             <span className="text-[15px]">Sozlamalar</span>
             <span>✎</span>
-          </div>
+          </button>
         </aside>
 
         <div className="flex min-w-0 flex-1 flex-col bg-[#f6f4f0]">
